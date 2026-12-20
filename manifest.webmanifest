@@ -1,0 +1,18 @@
+{
+  "name": "CalcPro Scientific Calculator",
+  "short_name": "CalcPro",
+  "description": "A clean scientific calculator for everyday and advanced math.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0f131a",
+  "theme_color": "#141821",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
